@@ -1,0 +1,6 @@
+{
+  "name": "Kilonotes",
+  "description": "Tablet-first note-taking, freehand sketching, flashcard study, and template studio app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
